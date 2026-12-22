@@ -15,7 +15,7 @@
 <body>
   <h1>Integritetspolicy</h1>
   <p><strong>App:</strong> Hijra (även känd som duaa.se)<br/>
-  <strong>Senast uppdaterad:</strong> Juli 2026</p>
+  <strong>Senast uppdaterad:</strong> December 2026</p>
 
   <h2>1. Sammanfattning</h2>
   <p>Hijra är en islamisk böne-, kalender- och självuppbyggnadsapp. Vi har inga
@@ -47,7 +47,8 @@
       <a href="https://www.bigdatacloud.com/">BigDataCloud</a> enbart för att slå upp
       <em>ortsnamnet</em> (t.ex. "Stockholm, Sverige"). Koordinaterna används bara för
       att besvara den förfrågan, lagras inte av oss och används aldrig för spårning eller
-      reklam. Nekar du plats kan du i stället välja stad manuellt – då sker inget sådant anrop.</li>
+      reklam. När orten byts medan appen är stängd slås namnet i stället upp av
+      telefonens egen tjänst (Apple eller Google). Nekar du plats kan du i stället välja stad manuellt – då sker inget sådant anrop.</li>
     <li><strong>Islamisk kalender:</strong> Högtider och minnesdagar hämtas från
       <a href="https://hijra.se/">hijra.se</a> (nedladdning av allmän kalenderdata, ingen personlig data skickas).</li>
     <li><strong>Ljudrecitationer:</strong> Listan över tillgängliga recitationer och
@@ -69,6 +70,11 @@
   <ul>
     <li><strong>Plats (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION):</strong> för
       bönetider och Qibla. Kan nekas – då används manuellt stadsval.</li>
+    <li><strong>Plats i bakgrunden:</strong> för att bönenotiser, widget och klocka ska
+      följa med när du reser, även när appen är stängd. På Android (ACCESS_BACKGROUND_LOCATION) är
+      detta av tills du slår på det i inställningarna. På iPhone frågar systemet om widgeten
+      får använda din plats. Notiser och klocka följer med först om du slår på det i
+      inställningarna och tillåter plats ”Alltid”. Du kan stänga av det när du vill.</li>
     <li><strong>Notifikationer:</strong> för bönetids- och påminnelsenotiser. Valfritt.</li>
   </ul>
 
