@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:29:36+00:00",
+  "generatedAt": "2026-12-24T18:07:49+00:00",
   "reciter": {
     "id": "hussein-ghareeb",
     "displayName": "Hussein Ghareeb",
@@ -7,8 +7,8 @@
   },
   "summary": {
     "totalEntries": 235,
-    "availableEntries": 55,
-    "missingEntries": 180
+    "availableEntries": 56,
+    "missingEntries": 179
   },
   "items": [
     {
@@ -903,13 +903,13 @@
       "folder": "manader/muharram",
       "content_file": "manader/muharram/ziyarat-ashura.md",
       "expected_source_pattern": "audio_library/hussein-ghareeb/source/manader/muharram/ziyarat-ashura.*",
-      "available": false,
-      "source_file": null,
-      "hosted_path": null,
-      "audio_url": null,
-      "extension": null,
-      "size_bytes": null,
-      "sha256": null
+      "available": true,
+      "source_file": "audio_library/hussein-ghareeb/source/manader/muharram/ziyarat-ashura.mp3",
+      "hosted_path": "hussein-ghareeb/manader/muharram/ziyarat-ashura.mp3",
+      "audio_url": "https://yomo001.github.io/duaa-audio/hussein-ghareeb/manader/muharram/ziyarat-ashura.mp3",
+      "extension": ".mp3",
+      "size_bytes": 12475272,
+      "sha256": "76d4383064cf247d2bb6305192d0dcbf480d8e49afd5729f3ce031b544c46b7b"
     },
     {
       "catalog_id": "manader--muharram--warith",
